@@ -1,0 +1,10 @@
+pandas
+numpy
+setuptools
+scikit-learn
+flask
+matplotlib
+seaborn
+mlflow 
+kfp
+joblib
